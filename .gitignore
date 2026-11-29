@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQLite workspace files
+*.sqbpro
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Database backups
+*backup*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+~$*
+
+# Credentials
+.env
+.env.*
+!.env.example

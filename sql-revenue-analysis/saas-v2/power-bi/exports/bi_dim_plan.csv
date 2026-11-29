@@ -1,0 +1,5 @@
+plan_id,plan_name,monthly_price,annual_price,annual_normalized_mrr,annual_discount_pct
+1,Starter,29,290,24.1666666666667,16.67
+2,Growth,79,790,65.8333333333333,16.67
+3,Business,149,1490,124.166666666667,16.67
+4,Enterprise,299,2990,249.166666666667,16.67
