@@ -1,25 +1,17 @@
-# Tianxiao He — Analytics Portfolio
+# Data Analytics Portfolio
 
-Graduate student in Applied Analytics & Applied Economics (Boston College).  
-Focus: Business Analytics, Revenue/FP&A, Ops Analytics. Tools: SQL, Python, Excel, Power BI/Tableau.
+I am a Boston College graduate in Applied Economics and Applied Analytics, focused on data analytics, business intelligence and quantitative business decision support.
 
-## Projects
-### 1) SQL Revenue & Retention Analysis (In progress)
-- Goal: build core revenue KPIs (MRR, churn, cohort retention, LTV) using SQL + dashboard
-- Tech: PostgreSQL / SQL, Power BI
-- Folder: /sql-revenue-analysis
+## Featured project
 
-### 2) Forecasting (Time Series)
-- Goal: forecasting & evaluation (ARIMA/ETS, feature engineering)
-- Tech: Python/R
-- Folder: /time-series-forecasting
+### [SaaS Revenue & Customer Analytics](sql-revenue-analysis/saas-v2/README.md)
 
-### 3) Operations KPI Dashboard
-- Goal: operational performance tracking + insights
-- Tech: SQL, Power BI/Tableau
-- Folder: /ops-kpi-dashboard
+End-to-end SQLite and Power BI project using 68,504 synthetic operational records over 22 months. Reconstructs historical subscription revenue, reconciles MRR movements, analyzes retention and cohorts, and monitors payment performance.
 
-## Contact
-- LinkedIn: www.linkedin.com/in/tianxiao-he-a18a46190
-- Email(1): Chenqin03@outlook.com
-- Email(2): Hetian@bc.com
+[![Dashboard preview](sql-revenue-analysis/saas-v2/assets/01_executive_overview.png)](sql-revenue-analysis/saas-v2/README.md)
+
+**Skills:** SQL, dimensional modeling, DAX, KPI design, data validation, business analysis.
+
+## Technical focus
+
+SQL · Python · R · Excel · Power BI · Statistical analysis · Revenue and customer analytics
